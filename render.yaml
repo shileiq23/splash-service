@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: splash-browser
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: PORT
+        value: 8050
+    healthCheckPath: /_ping
